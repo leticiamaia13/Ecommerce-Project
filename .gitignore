@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos grandes de dados
+*.csv
+*.zip
